@@ -15,6 +15,18 @@ export const protectedContracts = {
   'octofit-tracker/frontend/tests/app.contract.test.tsx': 'a5e731632ecf2a8b335cea709e7938779e0efc47b9d01a05a03dadab3cdcba17',
   'octofit-tracker/frontend/vite.config.ts': 'a1f305cc8a408189f264ef113a470303581bf15355e647631a3c0c8cb0f17b41',
   'octofit-tracker/frontend/tsconfig.json': '5cf5302ccdedebce59ab6734e9d8ffdc1091d828b6b527215ac33c0e17753596',
+I’m rerunning the selected command and checking that the validator remains executable.
+
+Ran terminal command: node .github/scripts/grade-step.mjs print-contract-hashes
+
+```text
+  'octofit-tracker/backend/tests/data.contract.test.ts': '4ba8958d2098d2223946072611494c97f3c2ec41c4b11a911c6baed8c3c87929',
+  'octofit-tracker/backend/tests/api.contract.test.ts': '910fa9d539e1fbc6478e4c65e13d790b43a92d228752a7a6a2108e34902716fd',
+  'octofit-tracker/backend/tsconfig.json': 'b639d29ed805f2ce9bd7ab0774f269a57dcd680a57fc6b5ab0d1024af892c67b',
+  'octofit-tracker/frontend/tests/app.contract.test.tsx': 'a5e731632ecf2a8b335cea709e7938779e0efc47b9d01a05a03dadab3cdcba17',
+  'octofit-tracker/frontend/vite.config.ts': 'a1f305cc8a408189f264ef113a470303581bf15355e647631a3c0c8cb0f17b41',
+  'octofit-tracker/frontend/tsconfig.json': '5cf5302ccdedebce59ab6734e9d8ffdc1091d828b6b527215ac33c0e17753596',
+```
 };
 export function contractHash(root, file) {
   return crypto.createHash('sha256').update(readText(root, file).replace(/\r\n/g, '\n')).digest('hex');
